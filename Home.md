@@ -1,2 +1,2 @@
 # Welcome to the NYC-Bridge-Structures wiki!\
-This will be where the wiki goes
+Link to teams wiki: [TEAMS](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::32e628e2-3275-4932-881a-3b6a63cc17ee?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A2%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3Aba1cc152584840789dafca20afe143ae%40thread.skype%22%7D&tenantId=3d234255-e20f-4205-88a5-9658a402999b)
